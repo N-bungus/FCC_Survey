@@ -1,0 +1,12 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: lightblue;
+  font-family: "monaco", "Lucidia Console", monospace;
+}
+
+h1 {
+  font-style: italic;
+}

@@ -1,0 +1,81 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="description" content="A simple survey page.">
+    <meta name="keywords" content="HTML, CSS, freeCodeCamp, Survey">
+    <meta name="author" content="Nicholas Venegas">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <h1 id="title">Share a story with me.</h1>
+
+    <p id="description">Take some time out of your day to share something with me, if you want.</p>
+
+      <form id="survey-form">
+
+      <label id="name-label">
+        Let's start with your name.
+      </label>
+
+      <input id="name" name="name" type="text" placeholder="name!" required>
+
+      <hr>
+
+      <label id="email-label">
+        I don't need this, but the project does.
+      </label>
+
+      <input id="email" type="email" placeholder="email!" pattern = "" required>
+
+      <hr>
+
+      <label id="number-label">
+        pick a number from 1 to 100. it won't do anything, I just want you to pick one.
+        </label>
+        
+      <input id="number" type="number" placeholder="#!" min="0" max="100">
+      
+      <hr>
+
+      <select id="dropdown">
+        <option>Pick a color</option>
+        <option>Red</option>
+        <option>Green</option>
+        <option>Blue</option>
+        <option>Green again</option>
+      </select>
+
+      <hr>
+      
+      <p>Do you like this project?</p>
+
+      <label for="yesButton">Yes</label>
+      <input type="radio" name="radio" id="Yes" value="A" name="A">
+
+      <label for="noButton">No</label>
+      <input type="radio" name="radio" id="No" value="B" name="B">
+
+      <hr>
+
+      <label for="checkA">I like cheese</label>
+      <input type="checkbox" name="value" value="checkA">
+
+      <br>
+
+      <label for="checkB">I like other stuff besides cheese</label>
+      <input type="checkbox" name="value" value="checkB">
+
+      <hr>
+
+      <label for="story">So... about that story.</label>
+      <textarea value="story"></textarea>
+
+      <hr>
+      
+      <input type="submit" id="submit">
+    </form>
+  </body>
+</html>
